@@ -1,0 +1,8 @@
+{
+  "contentVersion": 1,
+  "bundleUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/hot-v1/hot-bundle-v1.zip",
+  "sha256": "559eb6df94937d5dc6776ae77ff4c3c3aea8d5031b2568c68ed74e76c3404e92",
+  "minAppVersionCode": 8,
+  "notes": "Gói nội dung v1 đi kèm v2.0.6 (nền cho hot update sau này).",
+  "notesEn": "Content bundle v1 shipped with v2.0.6 (base for future hot updates)."
+}
