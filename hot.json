@@ -1,8 +1,1 @@
-{
-  "contentVersion": 7,
-  "bundleUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/hot-v7/hot-bundle-v7.zip",
-  "sha256": "e320d83a683730a93e0fcc5e918921c6b613dc33748cc2bac00a0d0a6b57f6d2",
-  "minAppVersionCode": 13,
-  "notes": "Gói nội dung v7 (cần APK v2.2.2): sửa tự cập nhật, nút Cập nhật ở menu.",
-  "notesEn": "Content v7 (requires APK v2.2.2): auto-update fix."
-}
+{"bundleUrl":"https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/hot-v8/hot-bundle-v8.zip","contentVersion":8,"minAppVersionCode":13,"notes":"Gói nội dung v8 (cần APK v2.2.2): sửa rig nhân vật không vỡ, khôi phục texture gốc, số áo dán sát lưng, nhân vật chọn nhỏ vừa khung, cầu nhỏ mềm đúng tỉ lệ.","notesEn":"Content v8 (requires APK v2.2.2): safe character rig, original textures restored, flush jersey numbers, smaller select character and shuttle.","sha256":"5e1635ee373ba9ca3e20292086f5be250777ce041f1fe44d90fa7482fbb0f728"}
