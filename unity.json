@@ -1,7 +1,7 @@
 {
-  "versionName": "1.2.1",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/unity-v1.2.1/DaCauDaiChien3D-Unity-v1.2.1.apk",
-  "sha256": "774acc7e9b8e9c88a40e7437fa2620dde0fc56e531ff62999292fce6c16b3274",
-  "notes": "Unity v1.2.1: menu graffiti, lưới trong, joystick/vuốt đúng hướng, online phòng mã, đồ họa lung linh."
+  "versionName": "1.2.2",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/unity-v1.2.2/DaCauDaiChien3D-Unity-v1.2.2.apk",
+  "sha256": "607fa40ca8e6c068ab0be57eff14794a44adeaac7ba58047bffedd9b733fe6d2",
+  "notes": "Unity v1.2.2"
 }
