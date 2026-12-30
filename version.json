@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.2.1",
-  "apkUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/v2.2.1/DaCauDaiChien3D-v2.2.1.apk",
-  "notes": "v2.2.1: sửa đăng nhập Google treo (timeout tự mở chọn tài khoản), sửa ngắm hướng sút, tay vung tự nhiên, 5 map điện ảnh.",
-  "notesEn": "v2.2.1: Google sign-in hang fix with account-picker fallback, swipe aiming fix, natural arms, cinematic maps."
+  "versionCode": 13,
+  "versionName": "2.2.2",
+  "apkUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/v2.2.2/DaCauDaiChien3D-v2.2.2.apk",
+  "notes": "v2.2.2: sửa tự cập nhật — kiểm tra ngay khi mở game, nút Cập nhật rõ ở menu, bỏ cache manifest, bản hot cũ không che APK mới.",
+  "notesEn": "v2.2.2: auto-update fix — checks on launch, clear Update button, no manifest cache."
 }

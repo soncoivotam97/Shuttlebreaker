@@ -1,8 +1,8 @@
 {
-  "contentVersion": 6,
-  "bundleUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/hot-v6/hot-bundle-v6.zip",
-  "sha256": "b6ad21a2c255bb1b7deae4cd3d429f73cf3e45ad61acf8e6805f52a18caf984f",
-  "minAppVersionCode": 12,
-  "notes": "Gói nội dung v6 (cần APK v2.2.1): ngắm hướng vuốt trái/phải mũi tên rõ, tay nhân vật vung tự nhiên, Chị Đại hạ tay, 5 map điện ảnh.",
-  "notesEn": "Content bundle v6 (requires APK v2.2.1): swipe aiming, natural arm swing, cinematic maps."
+  "contentVersion": 7,
+  "bundleUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/hot-v7/hot-bundle-v7.zip",
+  "sha256": "e320d83a683730a93e0fcc5e918921c6b613dc33748cc2bac00a0d0a6b57f6d2",
+  "minAppVersionCode": 13,
+  "notes": "Gói nội dung v7 (cần APK v2.2.2): sửa tự cập nhật, nút Cập nhật ở menu.",
+  "notesEn": "Content v7 (requires APK v2.2.2): auto-update fix."
 }
