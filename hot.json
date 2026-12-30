@@ -1,8 +1,8 @@
 {
-  "contentVersion": 1,
-  "bundleUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/hot-v1/hot-bundle-v1.zip",
-  "sha256": "559eb6df94937d5dc6776ae77ff4c3c3aea8d5031b2568c68ed74e76c3404e92",
+  "contentVersion": 2,
+  "bundleUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/hot-v2/hot-bundle-v2.zip",
+  "sha256": "af6894da3f8493be1211e14f9ebe9c9467c8564ced16c4e4b92e8a42d7044442",
   "minAppVersionCode": 8,
-  "notes": "Gói nội dung v1 đi kèm v2.0.6 (nền cho hot update sau này).",
-  "notesEn": "Content bundle v1 shipped with v2.0.6 (base for future hot updates)."
+  "notes": "Gói nội dung v2: cầu DB001 đẹp hơn, đăng nhập chỉ Google + khách.",
+  "notesEn": "Content bundle v2: prettier DB001 shuttlecock, Google + guest sign-in only."
 }

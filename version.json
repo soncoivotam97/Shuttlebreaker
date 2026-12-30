@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "2.0.6",
-  "apkUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/v2.0.6/DaCauDaiChien3D-v2.0.6.apk",
-  "notes": "v2.0.6: nhân vật hết cúi gằm mặt, cầu DB001 dựng đúng đế dưới lông trên; tiếng Anh dịch hết; đồ họa lung linh hơn (nắng vàng trên sông, hạt sáng, vệt cầu); ăn mừng pháo giấy + xem lại pha ăn điểm 0.5x có nút bỏ qua; hồ sơ khách + chuẩn bị đăng nhập Facebook/Google/LINE; tự cập nhật nội dung trong game (hot update); màn chờ mới logo + cầu cầu vồng, hết chớp màn xanh; menu gọn bấm CHƠI mở bảng chọn chế độ/map/độ khó/số chạm; 5 map nâng cấp, bông tuyết tròn 6 cánh; nhân vật màn chọn to rõ bên trái.",
-  "notesEn": "v2.0.6: characters no longer bow their heads, DB001 shuttlecock upright; complete English; sparklier graphics; confetti celebration + 0.5x point replay with skip; guest profile + Facebook/Google/LINE login preparation; in-game hot updates; new loading screen, no blue flash; compact menu with play-mode panel; upgraded maps, round snowflakes; bigger character on select screen."
+  "versionCode": 9,
+  "versionName": "2.1.0",
+  "apkUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/v2.1.0/DaCauDaiChien3D-v2.1.0.apk",
+  "notes": "v2.1.0: đổi package sang com.dangson.dacaudaichien (cài như app mới, gỡ bản cũ sau khi cài); cầu DB001 làm lại lông trắng dài mềm cong xòe, đế tròn xếp lớp xanh/trắng gọn đúng tỉ lệ, áp dụng mọi mẫu cầu; đăng nhập chỉ còn Google + chơi khách (bỏ Facebook/LINE).",
+  "notesEn": "v2.1.0: package changed to com.dangson.dacaudaichien (installs as a new app); redesigned DB001 shuttlecock with soft curved white feathers and a compact layered base, applied to all shuttlecocks; sign-in is now Google + guest only."
 }
