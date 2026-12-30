@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "2.1.0",
-  "apkUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/v2.1.0/DaCauDaiChien3D-v2.1.0.apk",
-  "notes": "v2.1.0: đổi package sang com.dangson.dacaudaichien (cài như app mới, gỡ bản cũ sau khi cài); cầu DB001 làm lại lông trắng dài mềm cong xòe, đế tròn xếp lớp xanh/trắng gọn đúng tỉ lệ, áp dụng mọi mẫu cầu; đăng nhập chỉ còn Google + chơi khách (bỏ Facebook/LINE).",
-  "notesEn": "v2.1.0: package changed to com.dangson.dacaudaichien (installs as a new app); redesigned DB001 shuttlecock with soft curved white feathers and a compact layered base, applied to all shuttlecocks; sign-in is now Google + guest only."
+  "versionCode": 11,
+  "versionName": "2.2.0",
+  "apkUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/v2.2.0/DaCauDaiChien3D-v2.2.0.apk",
+  "notes": "v2.2.0 bản lớn: đăng nhập Google thật (Credential Manager, tên/avatar/email); cầu trắng mềm đế nhỏ + mẫu lông đỏ, map tuyết cầu phát sáng đỏ; miệng Bé Tia Chớp sạch; trọng tài chibi áo sọc ghế cao thổi còi chỉ tay; luật ra ngoài đối thủ +1 điểm; tiếng chạm cầu bụp trầm mềm; cắt cảnh VS trước trận (bỏ qua được), zoom ăn điểm, replay điện ảnh; map sông thuyền/chòi/thác, trường có nhà trường, biển ô che, neon đèn lồng, tuyết thông/người tuyết; cờ trường nhỏ cao hai bên xa không che sân; giữ nút ĐÁ QUA vuốt trái/phải/lên/xuống chỉnh hướng+lực có vòng ngắm và điểm rơi dự đoán; camera cao xa toàn sân; loading phủ kín màn không viền.",
+  "notesEn": "v2.2.0 big update: real Google sign-in (Credential Manager, name/avatar/email); soft white shuttlecock with compact base plus red-feather variant and red glow on snow map; clean mouth; chibi striped-shirt referee on high chair with whistle signals; out = opponent +1 point; soft low thump contact sounds; VS intro cutscene (skippable), point zoom, cinematic replay; richer maps; small high school flags at far sides; hold kick button and swipe to aim/power with predicted landing; high wide camera; full-screen loading without borders."
 }

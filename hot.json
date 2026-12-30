@@ -1,8 +1,8 @@
 {
-  "contentVersion": 2,
-  "bundleUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/hot-v2/hot-bundle-v2.zip",
-  "sha256": "af6894da3f8493be1211e14f9ebe9c9467c8564ced16c4e4b92e8a42d7044442",
-  "minAppVersionCode": 8,
-  "notes": "Gói nội dung v2: cầu DB001 đẹp hơn, đăng nhập chỉ Google + khách.",
-  "notesEn": "Content bundle v2: prettier DB001 shuttlecock, Google + guest sign-in only."
+  "contentVersion": 4,
+  "bundleUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/hot-v4/hot-bundle-v4.zip",
+  "sha256": "f3642bd527d879d8bd3f31d741c59ea570eb9c52aa74dd9bf8649d48657513db",
+  "minAppVersionCode": 11,
+  "notes": "Gói nội dung v4 (cần APK v2.2.0): cầu/miệng/trọng tài/luật ra ngoài/âm thanh/cắt cảnh VS/map/camera cao xa/chỉnh hướng sút/loading full màn.",
+  "notesEn": "Content bundle v4 (requires APK v2.2.0): shuttlecock, mouth, referee, out rule, sounds, VS cutscene, maps, high camera, swipe aiming, full-screen loading."
 }
