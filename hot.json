@@ -1,8 +1,8 @@
 {
-  "contentVersion": 4,
-  "bundleUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/hot-v4/hot-bundle-v4.zip",
-  "sha256": "f3642bd527d879d8bd3f31d741c59ea570eb9c52aa74dd9bf8649d48657513db",
+  "contentVersion": 5,
+  "bundleUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/hot-v5/hot-bundle-v5.zip",
+  "sha256": "fd70fa561e671c8bb3db85183f50aa7ff196e474acc0aa5cfba9fedd87a62dbf",
   "minAppVersionCode": 11,
-  "notes": "Gói nội dung v4 (cần APK v2.2.0): cầu/miệng/trọng tài/luật ra ngoài/âm thanh/cắt cảnh VS/map/camera cao xa/chỉnh hướng sút/loading full màn.",
-  "notesEn": "Content bundle v4 (requires APK v2.2.0): shuttlecock, mouth, referee, out rule, sounds, VS cutscene, maps, high camera, swipe aiming, full-screen loading."
+  "notes": "Gói nội dung v5 (cần APK v2.2.0): Chị Đại mint + trọng tài model thật ngậm còi, số áo sau lưng 07/10/09/11, làm sạch trang phục/mặt (màu phẳng tươi, má hồng nhạt, mắt sáng).",
+  "notesEn": "Content bundle v5 (requires APK v2.2.0): real Mint + referee models (whistle in mouth), jersey numbers 07/10/09/11, cleaned outfits/faces (flat fresh colors, light blush, brighter eyes)."
 }
