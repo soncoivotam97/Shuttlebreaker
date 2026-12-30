@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/v2.2.0/DaCauDaiChien3D-v2.2.0.apk",
-  "notes": "v2.2.0 bản lớn: đăng nhập Google thật (Credential Manager, tên/avatar/email); cầu trắng mềm đế nhỏ + mẫu lông đỏ, map tuyết cầu phát sáng đỏ; miệng Bé Tia Chớp sạch; trọng tài chibi áo sọc ghế cao thổi còi chỉ tay; luật ra ngoài đối thủ +1 điểm; tiếng chạm cầu bụp trầm mềm; cắt cảnh VS trước trận (bỏ qua được), zoom ăn điểm, replay điện ảnh; map sông thuyền/chòi/thác, trường có nhà trường, biển ô che, neon đèn lồng, tuyết thông/người tuyết; cờ trường nhỏ cao hai bên xa không che sân; giữ nút ĐÁ QUA vuốt trái/phải/lên/xuống chỉnh hướng+lực có vòng ngắm và điểm rơi dự đoán; camera cao xa toàn sân; loading phủ kín màn không viền.",
-  "notesEn": "v2.2.0 big update: real Google sign-in (Credential Manager, name/avatar/email); soft white shuttlecock with compact base plus red-feather variant and red glow on snow map; clean mouth; chibi striped-shirt referee on high chair with whistle signals; out = opponent +1 point; soft low thump contact sounds; VS intro cutscene (skippable), point zoom, cinematic replay; richer maps; small high school flags at far sides; hold kick button and swipe to aim/power with predicted landing; high wide camera; full-screen loading without borders."
+  "versionCode": 12,
+  "versionName": "2.2.1",
+  "apkUrl": "https://github.com/soncoivotam97/da-cau-dai-chien-3d/releases/download/v2.2.1/DaCauDaiChien3D-v2.2.1.apk",
+  "notes": "v2.2.1: sửa đăng nhập Google treo (timeout tự mở chọn tài khoản), sửa ngắm hướng sút, tay vung tự nhiên, 5 map điện ảnh.",
+  "notesEn": "v2.2.1: Google sign-in hang fix with account-picker fallback, swipe aiming fix, natural arms, cinematic maps."
 }
